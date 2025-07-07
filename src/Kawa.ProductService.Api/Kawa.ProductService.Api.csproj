@@ -14,4 +14,8 @@
       <ProjectReference Include="..\Kawa.ProductService.ServiceDefaults\Kawa.ProductService.ServiceDefaults.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+        <InternalsVisibleTo Include="Kawa.ProductService.Api.Tests" />
+    </ItemGroup>
+
 </Project>

@@ -1,0 +1,25 @@
+﻿namespace Kawa.ProductService.Api.Tests;
+
+public class WeatherForecastTest : IClassFixture<CustomWebApplicationFactory>
+{
+    private readonly CustomWebApplicationFactory _factory;
+    
+    public WeatherForecastTest(CustomWebApplicationFactory factory)
+    {
+        _factory = factory;
+    }
+    
+    [Fact]
+    public async Task GetWeather_ShouldReturn200()
+    {
+        // Arrange
+        var client = _factory.CreateClient();
+
+        // Act
+        var response = await client.GetAsync("/weatherforecast");
+
+        // Assert
+        response.EnsureSuccessStatusCode();
+        Assert.Equal(System.Net.HttpStatusCode.OK, response.StatusCode);
+    }
+}
