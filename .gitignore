@@ -4,3 +4,9 @@ obj/
 riderModule.iml
 /_ReSharper.Caches/
 .idea
+.vs
+bin/
+   obj/
+   .vs/
+   *.user
+   *.suo
