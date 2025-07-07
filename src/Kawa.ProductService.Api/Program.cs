@@ -1,3 +1,10 @@
+using Kawa.ProductService.Api.Services;
+using Kawa.ProductService.Api.Models;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -5,6 +12,15 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
 
 builder.AddServiceDefaults();
+builder.AddRabbitMQClient("messaging");
+
+// Ajouter les contrôleurs à l'application
+builder.Services.AddControllers();
+
+// Ajouter les services de messagerie
+builder.Services.AddScoped<IMessageBrokerService, MessageBrokerService>();
+builder.Services.AddScoped<IMessageHandler<ProductMessage>, ProductMessageHandler>();
+builder.Services.AddHostedService<MessageConsumerService>();
 
 var app = builder.Build();
 
@@ -15,6 +31,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.MapControllers();
 
 var summaries = new[]
 {
