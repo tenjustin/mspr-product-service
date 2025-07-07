@@ -7,6 +7,12 @@ var pgDb = builder.AddPostgres("postgres")
     .WithPgAdmin()
     .AddDatabase("product-service-db");
 
+var username = builder.AddParameter("username", "username");
+var password = builder.AddParameter("password", "password");
+
+var rabbitmq = builder.AddRabbitMQ("messaging", username, password)
+                      .WithManagementPlugin();
+
 var api = builder.AddProject<Kawa_ProductService_Api>("api")
     .WithReference(pgDb)
     .WaitFor(pgDb);

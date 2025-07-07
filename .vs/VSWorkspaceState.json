@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\Kawa.ProductService.Api",
+    "\\src\\Kawa.ProductService.AppHost",
+    "\\src\\Kawa.ProductService.ServiceDefaults"
+  ],
+  "SelectedNode": "\\src\\Kawa.ProductService.Api\\Kawa.ProductService.Api.csproj",
+  "PreviewInSolutionExplorer": false
+}
