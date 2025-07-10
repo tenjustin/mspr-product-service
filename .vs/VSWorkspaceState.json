@@ -6,6 +6,6 @@
     "\\src\\Kawa.ProductService.AppHost",
     "\\src\\Kawa.ProductService.ServiceDefaults"
   ],
-  "SelectedNode": "\\src\\Kawa.ProductService.Api\\Kawa.ProductService.Api.csproj",
+  "SelectedNode": "\\src\\Kawa.ProductService.Api\\Program.cs",
   "PreviewInSolutionExplorer": false
 }

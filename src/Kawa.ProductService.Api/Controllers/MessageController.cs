@@ -24,8 +24,8 @@ public class MessageController : ControllerBase
         try
         {
             // Configuration d'échange et de clé de routage
-            const string exchange = "client-service";
-            var routingKey = $"client.{message.Action?.ToLower() ?? "default"}";
+            const string exchange = "product-service";
+            var routingKey = $"product.{message.Action?.ToLower() ?? "default"}";
 
             _messageBroker.PublishMessage(exchange, routingKey, message);
 
