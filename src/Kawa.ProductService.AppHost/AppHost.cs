@@ -10,5 +10,5 @@ var pgDb = builder.AddPostgres("postgres")
 var api = builder.AddProject<Kawa_ProductService_Api>("api")
     .WithReference(pgDb)
     .WaitFor(pgDb);
-    
+
 builder.Build().Run();
