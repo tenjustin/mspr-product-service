@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "FDd8jqZrehM=",
+  "dgSpecHash": "Jbl59nToSZ0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj",
+  "projectFilePath": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\FlowUP\\.nuget\\packages\\aspire.dashboard.sdk.win-x64\\9.3.1\\aspire.dashboard.sdk.win-x64.9.3.1.nupkg.sha512",
     "C:\\Users\\FlowUP\\.nuget\\packages\\aspire.hosting\\9.3.1\\aspire.hosting.9.3.1.nupkg.sha512",

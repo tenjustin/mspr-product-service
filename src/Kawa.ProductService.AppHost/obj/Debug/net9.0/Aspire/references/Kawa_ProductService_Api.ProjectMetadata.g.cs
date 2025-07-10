@@ -7,5 +7,5 @@ namespace Projects;
 [global::System.Diagnostics.DebuggerDisplay("Type = {GetType().Name,nq}, ProjectPath = {ProjectPath}")]
 public class Kawa_ProductService_Api : global::Aspire.Hosting.IProjectMetadata
 {
-    public string ProjectPath => """C:\Users\FlowUP\mspr-product-service\src\Kawa.ProductService.Api\Kawa.ProductService.Api.csproj""";
+    public string ProjectPath => """C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.Api\Kawa.ProductService.Api.csproj""";
 }

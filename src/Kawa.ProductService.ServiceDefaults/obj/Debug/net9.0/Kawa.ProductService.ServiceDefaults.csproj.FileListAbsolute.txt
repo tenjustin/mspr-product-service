@@ -11,3 +11,16 @@ C:\Users\FlowUP\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj
 C:\Users\FlowUP\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\refint\Kawa.ProductService.ServiceDefaults.dll
 C:\Users\FlowUP\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.pdb
 C:\Users\FlowUP\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\ref\Kawa.ProductService.ServiceDefaults.dll
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\bin\Debug\net9.0\Kawa.ProductService.ServiceDefaults.deps.json
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\bin\Debug\net9.0\Kawa.ProductService.ServiceDefaults.dll
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\bin\Debug\net9.0\Kawa.ProductService.ServiceDefaults.pdb
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.csproj.AssemblyReference.cache
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.AssemblyInfoInputs.cache
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.AssemblyInfo.cs
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.csproj.CoreCompileInputs.cache
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.sourcelink.json
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.dll
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\refint\Kawa.ProductService.ServiceDefaults.dll
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\Kawa.ProductService.ServiceDefaults.pdb
+C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.ServiceDefaults\obj\Debug\net9.0\ref\Kawa.ProductService.ServiceDefaults.dll

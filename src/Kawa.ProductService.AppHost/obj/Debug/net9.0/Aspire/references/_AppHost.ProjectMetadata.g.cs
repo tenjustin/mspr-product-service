@@ -8,5 +8,5 @@ namespace Projects;
 public class Kawa_ProductService_AppHost
 {
     private Kawa_ProductService_AppHost() { }
-    public static string ProjectPath => """C:\Users\FlowUP\mspr-product-service\src\Kawa.ProductService.AppHost""";
+    public static string ProjectPath => """C:\Users\FlowUP\source\repos\mspr-product-service\src\Kawa.ProductService.AppHost""";
 }

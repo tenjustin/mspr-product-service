@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "Kawa.ProductService.Api.Controllers.MessageController",
+    "Method": "SendMessage",
+    "RelativePath": "Message",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "message",
+        "Type": "Kawa.ProductService.Api.Models.ProductMessage",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Program\u002B\u003C\u003Ec__DisplayClass0_0",
     "Method": "\u003C\u003CMain\u003E$\u003Eb__0",
     "RelativePath": "weatherforecast",

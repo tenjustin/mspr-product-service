@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj": {}
+    "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj": {}
   },
   "projects": {
-    "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj": {
+    "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj",
+        "projectUniqueName": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj",
         "projectName": "Kawa.ProductService.AppHost",
-        "projectPath": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj",
+        "projectPath": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\Kawa.ProductService.AppHost.csproj",
         "packagesPath": "C:\\Users\\FlowUP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\obj\\",
+        "outputPath": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -89,7 +89,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

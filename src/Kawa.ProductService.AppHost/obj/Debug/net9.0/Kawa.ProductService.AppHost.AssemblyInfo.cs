@@ -18,15 +18,17 @@ using System.Reflection;
     "ext\\")]
 [assembly: System.Reflection.AssemblyMetadata("dcpbinpath", "C:\\Users\\FlowUP\\.nuget\\packages\\aspire.hosting.orchestration.win-x64\\9.3.1\\tools\\" +
     "ext\\bin\\")]
-[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost")]
+[assembly: System.Reflection.AssemblyMetadata("apphostprojectpath", "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost" +
+    "")]
 [assembly: System.Reflection.AssemblyMetadata("apphostprojectname", "Kawa.ProductService.AppHost.csproj")]
 [assembly: System.Reflection.AssemblyMetadata("aspiredashboardpath", "C:\\Users\\FlowUP\\.nuget\\packages\\aspire.dashboard.sdk.win-x64\\9.3.1\\tools\\Aspire.D" +
     "ashboard.exe")]
-[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.AppHost\\obj\\")]
+[assembly: System.Reflection.AssemblyMetadataAttribute("apphostprojectbaseintermediateoutputpath", "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.AppHost" +
+    "\\obj\\")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Kawa.ProductService.AppHost")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+823c09309aab31752c12b0e96b784c6609eafc6f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a6958fb713e34a9a676737ad2ded027287f0bb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Kawa.ProductService.AppHost")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Kawa.ProductService.AppHost")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

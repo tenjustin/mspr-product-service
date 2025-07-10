@@ -2030,11 +2030,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.ServiceDefaults\\Kawa.ProductService.ServiceDefaults.csproj",
+      "projectUniqueName": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.ServiceDefaults\\Kawa.ProductService.ServiceDefaults.csproj",
       "projectName": "Kawa.ProductService.ServiceDefaults",
-      "projectPath": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.ServiceDefaults\\Kawa.ProductService.ServiceDefaults.csproj",
+      "projectPath": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.ServiceDefaults\\Kawa.ProductService.ServiceDefaults.csproj",
       "packagesPath": "C:\\Users\\FlowUP\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\FlowUP\\mspr-product-service\\src\\Kawa.ProductService.ServiceDefaults\\obj\\",
+      "outputPath": "C:\\Users\\FlowUP\\source\\repos\\mspr-product-service\\src\\Kawa.ProductService.ServiceDefaults\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2121,7 +2121,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

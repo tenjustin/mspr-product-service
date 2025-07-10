@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Kawa.ProductService.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+823c09309aab31752c12b0e96b784c6609eafc6f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a6958fb713e34a9a676737ad2ded027287f0bb1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Kawa.ProductService.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Kawa.ProductService.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

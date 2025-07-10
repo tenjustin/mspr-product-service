@@ -15,6 +15,9 @@ var rabbitmq = builder.AddRabbitMQ("messaging", username, password)
 
 var api = builder.AddProject<Kawa_ProductService_Api>("api")
     .WithReference(pgDb)
-    .WaitFor(pgDb);
-    
+    .WithReference(rabbitmq)
+    .WaitFor(pgDb)
+    .WaitFor(rabbitmq);
+
+
 builder.Build().Run();
