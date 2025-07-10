@@ -3,12 +3,12 @@
 public class WeatherForecastTest : IClassFixture<CustomWebApplicationFactory>
 {
     private readonly CustomWebApplicationFactory _factory;
-    
+
     public WeatherForecastTest(CustomWebApplicationFactory factory)
     {
         _factory = factory;
     }
-    
+
     [Fact]
     public async Task GetWeather_ShouldReturn200()
     {
