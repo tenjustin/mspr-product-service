@@ -13,11 +13,16 @@ var password = builder.AddParameter("password", "password");
 var rabbitmq = builder.AddRabbitMQ("messaging", username, password)
                       .WithManagementPlugin();
 
-var api = builder.AddProject<Kawa_ProductService_Api>("api")
+var migration = builder.AddProject<Kawa_ProductService_MigrationService>("migration")
     .WithReference(pgDb)
-    .WithReference(rabbitmq)
-    .WaitFor(pgDb)
-    .WaitFor(rabbitmq);
+    .WaitFor(pgDb);
 
+
+var api = builder.AddProject<Kawa_ProductService_Api>("api")
+    .WithReference(migration)
+    .WithReference(rabbitmq)
+    .WithReference(pgDb)
+    .WaitFor(migration)
+    .WaitFor(rabbitmq);
 
 builder.Build().Run();

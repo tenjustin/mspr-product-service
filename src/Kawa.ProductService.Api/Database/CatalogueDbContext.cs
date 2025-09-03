@@ -28,11 +28,11 @@ namespace Kawa.ProductService.Api.Database
 
                 entity.Property(p => p.Prix)
                       .IsRequired()
-                      .HasPrecision(10, 2); 
+                      .HasPrecision(10, 2);
 
                 entity.Property(p => p.Stock)
                       .IsRequired()
-                      .HasDefaultValue(0); 
+                      .HasDefaultValue(0);
 
                 entity.Property(p => p.CreatedAt)
                       .IsRequired();
