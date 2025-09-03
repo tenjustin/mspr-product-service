@@ -18,6 +18,7 @@
 
     <ItemGroup>
       <ProjectReference Include="..\Kawa.ProductService.Api\Kawa.ProductService.Api.csproj" />
+      <ProjectReference Include="..\Kawa.ProductService.MigrationService\Kawa.ProductService.MigrationService.csproj" />
     </ItemGroup>
 
 </Project>
