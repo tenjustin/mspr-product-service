@@ -5,6 +5,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UserSecretsId>dotnet-Kawa.ProductService.MigrationService-7d2e35dd-8688-4cd5-96a1-289fb8ed7082</UserSecretsId>
+    <ContainerRepository>tenjustin/product-service-migrations</ContainerRepository>
+    <ContainerRegistry>ghcr.io</ContainerRegistry>
   </PropertyGroup>
 
   <ItemGroup>

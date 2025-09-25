@@ -21,6 +21,10 @@ builder.AddServiceDefaults();
 builder.AddNpgsqlDbContext<CatalogueDbContext>("product-service-db");
 builder.AddRabbitMQClient("messaging");
 
+builder.Services.AddHealthChecks()
+    .AddDbContextCheck<CatalogueDbContext>(builder.Configuration.GetConnectionString("product-service-db"))
+    .AddRabbitMQ(builder.Configuration.GetConnectionString("messaging")!, name: "rabbitmq");
+
 // Ajouter les contr�leurs � l'application
 builder.Services.AddControllers();
 
@@ -40,6 +44,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+app.MapHealthChecks("/healthz");
 app.MapControllers();
 
 app.Run();
